@@ -145,12 +145,6 @@ Output: `target/ItemControl.jar`
 
 <div align="center">
 
-<br>
-
-<img src="made-with.png" alt="Made with ❤️ by NoCoPa" height="40">
-
-<br><br>
-
 **ItemControl** — Because some items just shouldn't exist on your server.
 
 </div>
