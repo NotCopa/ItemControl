@@ -14,11 +14,6 @@
 <img src="https://img.shields.io/badge/Paper-1.21%20→%2026.3-00AA00?style=for-the-badge&logo=minecraft&logoColor=white" alt="Paper">
 <img src="https://img.shields.io/badge/Java-21%20%7C%2025-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 
-<br><br>
-
-<img src="license.png" alt="LICENSE • ALL RIGHTS RESERVED" height="36">
-
-<br><br>
 
 **Author:** [NoCoPa](https://t.me/nocopa)
 
