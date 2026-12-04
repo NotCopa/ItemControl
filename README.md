@@ -15,6 +15,7 @@
 <img src="https://img.shields.io/badge/Java-21%20%7C%2025-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 
 
+
 **Author:** [NoCoPa](https://t.me/nocopa)
 
 
