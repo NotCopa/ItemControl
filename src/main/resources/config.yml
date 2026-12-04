@@ -1,0 +1,80 @@
+settings:
+  countdown-seconds: 3
+  blocks-per-tick: 1000
+  chunks-per-tick: 2
+  inventory-scan-ticks: 100
+  scan-chunk-load: true
+  clean-containers: true
+  clean-ender-chests: true
+  clean-item-frames: true
+  drop-container-contents: true
+  log-actions: true
+  date-format: "yyyy-MM-dd HH:mm:ss"
+  note-suggestions:
+    - done
+    - cleanup
+    - test
+
+gui:
+  border-material: GRAY_STAINED_GLASS_PANE
+  titles:
+    add: "&8ItemControl &7- Add items"
+    confirm: "&8Are you sure?"
+    info: "&8ItemControl &7- Deleted items"
+    delete: "&8ItemControl &7- Manage list"
+  buttons:
+    confirm: "&aConfirm"
+    reset: "&cReset"
+    yes: "&aYes"
+    no: "&cNo"
+    next: "&eNext page"
+    previous: "&ePrevious page"
+    undo: "&6Undo"
+    redo: "&bRedo"
+    reset-all: "&cReset deleted items"
+    question: "&eAre you sure?"
+    add-info: "&ePlace items here"
+  lore:
+    confirm: "&7Delete the placed items from the server"
+    reset: "&7Take back the placed items"
+    undo: "&7Bring back the last removed entry"
+    redo: "&7Remove the entry again"
+    reset-all: "&7Clear the whole deleted list"
+    listed: "&7Deleted from the server"
+    removable: "&eQ &7to remove from the list"
+    add-info: "&7Items placed in the free slots will be deleted"
+    page: "&7Page &f%page%&7/&f%pages%"
+  descriptions:
+    reset-stage: "&7Take back all placed items?"
+    confirm-stage: "&7Delete &f%count% &7item type(s) from the whole server?"
+    reset-all: "&7Clear the whole deleted list?"
+
+messages:
+  prefix: "&8[&bItemControl&8] &7"
+  player-only: "&cThis command can only be used by a player."
+  reloaded: "&aConfiguration and deleted list reloaded."
+  place-items-first: "&cPlace at least one item first."
+  nothing-to-reset: "&cThere is nothing to reset."
+  nothing-to-reset-all: "&cThe deleted list is already empty."
+  reset-done: "&aThe placed items were returned to you."
+  countdown: "&eDeleting in &f%seconds%&es"
+  deleted-done: "&aDeleted from the server: &f%items%"
+  already-deleted: "&cThose items are already deleted."
+  removed-from-list: "&aRemoved &f%item% &afrom the deleted list."
+  undo-done: "&aUndone: &f%item% &ais deleted again."
+  redo-done: "&aRedone: &f%item% &ais removed from the list again."
+  nothing-to-undo: "&cNothing to undo."
+  nothing-to-redo: "&cNothing to redo."
+  all-reset: "&aThe deleted list was reset."
+  blocked: "&cThis item has been deleted from the server."
+  help:
+    - "&bItemControl &7- commands"
+    - "&b/itemcontrol &7or &b/itemcontrol menu &8- &7open the menu to add items"
+    - "&b/itemcontrol info &8- &7show deleted items, with a reset button"
+    - "&b/itemcontrol delete &8- &7manage the list, press &fQ &7on an item to remove it"
+    - "&b/itemcontrol reload &8- &7reload config.yml and delete-blocks.yml"
+    - "&b/itemcontrol help &8- &7show this help"
+    - "&bFeatures"
+    - "&7Place items in the menu, confirm, and they are removed from the whole server after a countdown"
+    - "&7Deleted items are cleaned from inventories, containers, drops, item frames and placed blocks"
+    - "&7Undo and redo are available in the delete menu, actions are written to log.txt"

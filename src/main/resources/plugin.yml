@@ -1,0 +1,10 @@
+name: ItemControl
+version: ${project.version}
+main: dev.nocopa.itemcontrol.ItemControlPlugin
+api-version: '1.21'
+author: NoCoPa
+description: Remove items and blocks from the entire server
+permissions:
+  itemcontrol.admin:
+    description: Use every ItemControl command
+    default: op
