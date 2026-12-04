@@ -4,7 +4,7 @@
 
 <br><br>
 
-#  ItemControl
+#  ⚡ ItemControl
 
 ### Remove any item or block from the **entire server** — inventories, containers, drops, frames & placed blocks.
 
