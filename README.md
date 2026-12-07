@@ -107,14 +107,14 @@ messages:
 ## 🛠️ Building from Source
 
 ```bash
-# Paper 1.21.x (Java 21)
-mvn clean package
+» Paper 1.21.x (Java 21)
+maven compiler
 
-# Paper 26.2 (Java 25)
-mvn -Ppaper-26.2 clean package
+» Paper 26.2 (Java 25)
+maven compiler
 
-# Paper 26.3 (Java 25)
-mvn -Ppaper-26.3 clean package
+» Paper 26.3 (Java 25)
+maven compiler
 ```
 
 Output: `target/ItemControl.jar`
